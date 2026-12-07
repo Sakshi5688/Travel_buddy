@@ -1,0 +1,13 @@
+streamlit
+streamlit-folium
+folium
+langchain-openai
+langchain-core
+langgraph
+langgraph-checkpoint-sqlite
+python-dotenv
+pydantic
+pandas
+requests
+reportlab
+pytest
